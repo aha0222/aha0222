@@ -1,16 +1,14 @@
-## Hi there 👋
+# About me 👋
 
-<!--
-**aha0222/aha0222** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+aha0222/aha0222 is a ✨ special ✨ repository because its README.md (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
+- 🎓 I'm currently working on my college studies
+- 🌱 I'm currently learning math and computer science (CS)
+- 🤝 I'm looking to collaborate on positive projects and ideas
+- 🤲 I'm happy to help anyone who needs support
+- 💬 Ask me about anything — I'll do my best to answer
+- 📫 How to reach me: QQ - 1317485701
+- 😊 Pronouns: he/him
+- ⚡ Fun fact: If you've read this, congratulations — you've just wasted ten seconds!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
